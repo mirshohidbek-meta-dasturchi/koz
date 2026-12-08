@@ -1,0 +1,6 @@
+html{scroll-behavior:smooth}section,main,footer{scroll-margin-top:70px}
+.logo{font-family:Georgia,serif;letter-spacing:.3em;color:#a8843f!important}
+.btn-gold{background:#c5a059;color:#111}.btn-gold:hover{background:#d8b774;color:#111}
+.hero{padding:60px 0;background:linear-gradient(120deg,#c5a05933,transparent)}h1,h2{font-family:Georgia,serif}
+.card{transition:.25s}.card:hover{transform:translateY(-4px)}.card img,.big{aspect-ratio:1;object-fit:contain;width:100%;background:#f2f0ec;cursor:pointer}
+dialog{width:min(520px,94vw);border:1px solid #c5a059;border-radius:16px;background:var(--bs-body-bg);color:var(--bs-body-color)}
